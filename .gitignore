@@ -2,3 +2,5 @@ nember-miner-*/
 *.tar.gz
 mine-loop.sh
 *.log
+__pycache__/
+

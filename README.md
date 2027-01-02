@@ -2,6 +2,8 @@
 
 EmberPow miner for Nember (NEMB). The instance script downloads the official nember-miner 1.2.9 Linux package, checks the release checksum, and mines to the public address in `mining-address.txt`.
 
+Each accepted share is checked from the submitted header, nonce, and mix hash. The log then prints that share's difficulty and percent of block difficulty.
+
 This repo does not contain a private key. Ordinary KawPow miners cannot mine Nember.
 
 ## Vast or another Linux GPU instance
